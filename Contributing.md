@@ -1,0 +1,1 @@
+This is the main page for contributors to get information about how they can get involved with GeoFeatures.
